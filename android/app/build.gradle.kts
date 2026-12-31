@@ -35,6 +35,8 @@ android {
             // TODO: Add your own signing config for the release build.
             // Signing with the debug keys for now, so `flutter run --release` works.
             signingConfig = signingConfigs.getByName("debug")
+            // PDFBox has an optional JP2 decoder that is not bundled in this demo.
+            proguardFiles("proguard-rules.pro")
         }
     }
 }
